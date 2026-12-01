@@ -1,0 +1,13 @@
+# Virtuelle Umgebung
+.venv/
+
+# Datenbank und Laufzeitdaten (lokale Nutzdaten, nicht versionieren)
+*.db
+*.db-journal
+daten/
+
+# Caches
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/

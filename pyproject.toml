@@ -1,0 +1,28 @@
+[project]
+name = "studien-dashboard"
+version = "0.1.0"
+description = "Dashboard für das eigene Studium (IU-Portfolio DLBDSOOFPP01_D)"
+requires-python = ">=3.14,<3.15"
+
+[tool.ruff]
+line-length = 100
+target-version = "py314"
+
+[tool.ruff.lint]
+# E/F: pycodestyle und pyflakes, I: Importsortierung, B: Bugbear,
+# UP: moderne Syntax, D: Docstrings (Google-Stil), N: Namenskonventionen
+select = ["E", "F", "I", "B", "UP", "D", "N"]
+# N818 verlangt das Suffix "Error"; die Fehlerklassen tragen laut Gesamt-UML deutsche Namen
+# ("DomaenenFehler", "VersuchslimitErreicht").
+ignore = ["N818"]
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"
+
+[tool.ruff.lint.per-file-ignores]
+# Testfunktionen erklären sich über ihren Namen; ein Modul-Docstring genügt dort.
+"tests/**" = ["D101", "D102", "D103", "D107"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

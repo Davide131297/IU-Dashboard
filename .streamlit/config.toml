@@ -1,0 +1,16 @@
+# Streamlit-Konfiguration des Studien-Dashboards (Entscheidungen E37, E39).
+# Wird beim Start aus dem Projektordner automatisch gelesen.
+
+[server]
+# Nur auf dem eigenen Rechner erreichbar; Streamlit sucht dann auch keine externe IP-Adresse.
+address = "localhost"
+# Keine Frage nach einer E-Mail-Adresse beim allerersten Start (blockiert sonst das Terminal).
+showEmailPrompt = false
+
+[browser]
+# Keine Nutzungsstatistik an Streamlit senden.
+gatherUsageStats = false
+
+[client]
+# Nur die Menüpunkte für Betrachter, keine Entwickleroptionen in der Werkzeugleiste.
+toolbarMode = "viewer"
